@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Updated SEO-optimized Title -->
+    <title>Darul Ifta - Get Answers & Fatwa | Jamia Noor Ul Irfan</title>
+    <!-- SEO-optimized Description -->
+    <meta name="description" content="Darul Ifta of Jamia Noor Ul Irfan provides authentic answers and fatwas based on the Quran and Sunnah. Submit your questions confidentially and get clear guidance from our scholars.">
+    <!-- SEO Keywords -->
+    <meta name="keywords" content="Darul Ifta, Darulifta Ahlesunnat, Jamia Noor Ul Irfan, JAMIA NOOR UL IRFAN fatwa, Jamia Noor Ul Irfan Fatwa, Islamic questions, Islamic answers, Darul Ifta online">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Custom scrollbar for a sleek look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2d2d2d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #4a4a4a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background-color: #5a5a5a;
+        }
+        /* Style for the confirmation popup */
+        .modal {
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen flex items-center justify-center">
+
+    <!-- Main Container -->
+    <div class="container mx-auto p-4 md:p-8 lg:p-12 w-full max-w-4xl">
+        <!-- Main Card -->
+        <div class="bg-gray-900 rounded-3xl shadow-2xl overflow-hidden border border-gray-800">
+
+            <!-- Header Section -->
+            <div class="relative bg-gradient-to-br from-gray-800 to-gray-900 p-8 md:p-12 text-center border-b border-gray-800">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight">
+                    Darul Ifta
+                </h1>
+                <p class="mt-2 text-lg sm:text-xl text-gray-400 font-medium">
+                    Jamia Noor Ul Irfan
+                </p>
+            </div>
+
+            <!-- Content & Form Section -->
+            <div class="p-8 md:p-12 lg:flex lg:flex-row-reverse lg:gap-12">
+                <!-- Right Section: Question Form (Now first in the flexbox) -->
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-green-400 mb-6">Ask Your Question</h2>
+                    <form id="question-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-400 mb-1">Your Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-3 rounded-xl bg-gray-800 text-gray-200 border border-gray-700 focus:border-green-400 focus:ring-green-400 focus:outline-none transition-colors duration-200 shadow-sm">
+                        </div>
+                        <div>
+                            <label for="whatsapp" class="block text-sm font-medium text-gray-400 mb-1">Your WhatsApp Number</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" required
+                                class="w-full px-4 py-3 rounded-xl bg-gray-800 text-gray-200 border border-gray-700 focus:border-green-400 focus:ring-green-400 focus:outline-none transition-colors duration-200 shadow-sm"
+                                placeholder="e.g., +923001234567">
+                        </div>
+                        <div>
+                            <label for="question" class="block text-sm font-medium text-gray-400 mb-1">Your Question</label>
+                            <textarea id="question" name="question" rows="5" required
+                                class="w-full px-4 py-3 rounded-xl bg-gray-800 text-gray-200 border border-gray-700 focus:border-green-400 focus:ring-green-400 focus:outline-none transition-colors duration-200 shadow-sm"
+                                placeholder="Type your question here..."></textarea>
+                        </div>
+                        <div id="message-container" class="mt-4 text-center text-sm font-medium"></div>
+                        <button type="submit"
+                            class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50">
+                            Submit Question
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Left Section: Description (Now second in the flexbox) -->
+                <div class="lg:w-1/2">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-green-400 mb-4">Get Answers to Your Questions</h2>
+                    <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
+                        Welcome to the official website of Jamia Noor Ul Irfan. Here, you can submit your religious and Islamic questions to our esteemed scholars and receive a well-researched, authentic answer. Our mission is to provide clarity and guidance based on the Quran and Sunnah.
+                    </p>
+                    <div class="mt-6">
+                        <p class="text-gray-400 font-semibold text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block mr-2 text-green-400" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                                <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+                            </svg>
+                            Your questions will be handled with confidentiality and care.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Confirmation Modal (Popup) -->
+    <div id="confirmation-modal" class="modal fixed inset-0 flex items-center justify-center p-4 hidden">
+        <div class="bg-gray-800 rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl border border-gray-700 transform transition-all duration-300 scale-95 opacity-0" id="modal-content">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <h3 class="text-2xl font-bold text-white mb-2">Success!</h3>
+            <p class="text-gray-300 mb-6">Your question has been submitted successfully. We will get back to you shortly.</p>
+            <button id="close-modal-btn" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded-lg transition-all duration-300">
+                Close
+            </button>
+        </div>
+    </div>
+
+
+    <!-- Firebase SDKs - Loaded via CDN -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInWithCustomToken, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getDatabase, ref, push } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
+
+        // IMPORTANT: The firebaseConfig is provided by the user.
+        // It is NOT a global variable like __app_id or __initial_auth_token.
+        // It must be hard-coded as a const.
+        const firebaseConfig = {
+            apiKey: "AIzaSyCF-uHs1Bowj6Z4NT5HMatfqv_MPHbebuM",
+            authDomain: "earningreport-f6eec.firebaseapp.com",
+            databaseURL: "https://earningreport-f6eec-default-rtdb.firebaseio.com",
+            projectId: "earningreport-f6eec",
+            storageBucket: "earningreport-f6eec.firebasestorage.app",
+            messagingSenderId: "954265781188",
+            appId: "1:954265781188:web:106ee1f2574a4cd7f35a91",
+            measurementId: "G-WE411PZ4D2"
+        };
+
+        // --- Firebase Initialization and Authentication ---
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getDatabase(app);
+        const questionRef = ref(db, 'questions');
+
+        // Sign in anonymously to allow write access to the database
+        // The __initial_auth_token is provided by the canvas environment.
+        const customToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+        if (customToken) {
+            signInWithCustomToken(auth, customToken).catch((error) => {
+                console.error("Error signing in with custom token:", error);
+                signInAnonymously(auth);
+            });
+        } else {
+            signInAnonymously(auth);
+        }
+
+        // --- Form Handling & Popup Logic ---
+        const form = document.getElementById('question-form');
+        const nameInput = document.getElementById('name');
+        const whatsappInput = document.getElementById('whatsapp');
+        const questionInput = document.getElementById('question');
+        const messageContainer = document.getElementById('message-container');
+        const submitButton = form.querySelector('button[type="submit"]');
+
+        // Popup elements
+        const modal = document.getElementById('confirmation-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Display a loading state
+            submitButton.disabled = true;
+            submitButton.textContent = 'Submitting...';
+            messageContainer.className = 'text-center text-sm font-medium text-green-400';
+            messageContainer.textContent = 'Submitting your question...';
+
+            const name = nameInput.value.trim();
+            const whatsapp = whatsappInput.value.trim();
+            const question = questionInput.value.trim();
+
+            if (!name || !whatsapp || !question) {
+                displayMessage('Please fill in all the fields.', 'text-red-400');
+                submitButton.disabled = false;
+                submitButton.textContent = 'Submit Question';
+                return;
+            }
+
+            const newQuestion = {
+                name: name,
+                whatsapp: whatsapp,
+                question: question,
+                timestamp: new Date().toISOString()
+            };
+
+            // Use exponential backoff for retries
+            let attempts = 0;
+            const maxAttempts = 5;
+            let success = false;
+
+            while (attempts < maxAttempts && !success) {
+                try {
+                    await push(questionRef, newQuestion);
+                    showSuccessModal();
+                    form.reset();
+                    success = true;
+                } catch (error) {
+                    console.error("Error submitting question:", error);
+                    attempts++;
+                    if (attempts < maxAttempts) {
+                        const delay = Math.pow(2, attempts) * 1000; // 1s, 2s, 4s, 8s...
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                    }
+                }
+            }
+
+            if (!success) {
+                displayMessage('Failed to submit question. Please try again later.', 'text-red-400');
+            }
+
+            submitButton.disabled = false;
+            submitButton.textContent = 'Submit Question';
+        });
+
+        /**
+         * Shows the success confirmation modal.
+         */
+        function showSuccessModal() {
+            modal.classList.remove('hidden');
+            // Animate the modal content in
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+            }, 50);
+        }
+
+        /**
+         * Hides the success confirmation modal.
+         */
+        function hideSuccessModal() {
+            // Animate the modal content out
+            modalContent.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300); // Match this with the transition duration
+        }
+
+        // Close the modal when the button is clicked
+        closeModalBtn.addEventListener('click', hideSuccessModal);
+
+        // Close the modal if the user clicks outside the content area
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                hideSuccessModal();
+            }
+        });
+
+        /**
+         * Displays a message in the message container. Used for errors and loading states.
+         * @param {string} message The message to display.
+         * @param {string} className The Tailwind CSS class for styling.
+         */
+        function displayMessage(message, className) {
+            messageContainer.textContent = message;
+            messageContainer.className = `mt-4 text-center text-sm font-medium ${className}`;
+        }
+    </script>
+</body>
+</html>
